@@ -13,7 +13,7 @@ django-timezone-field==4.0
 djangorestframework==3.11.0
 drf-yasg[validation]==1.17.1
 gunicorn==20.0.4
-Jinja2==2.11.2
+Jinja2==3.1.6
 Markdown==3.2.2
 netaddr==0.8.0
 Pillow==7.2.0
